@@ -1,0 +1,28 @@
+name: VSReport
+version: 1.0.0
+main: studio.veyl.vsreport.VSReport
+api-version: '1.21'
+author: Veyl Studio
+description: A lightweight player reporting system.
+
+commands:
+  report:
+    description: Report a player to the staff team.
+    usage: /report <player> <reason>
+    permission: vsreport.use
+  reports:
+    description: View pending player reports.
+    usage: /reports [page]
+    permission: vsreport.staff
+  reportclear:
+    description: Clear pending reports.
+    usage: /reportclear [player]
+    permission: vsreport.staff
+
+permissions:
+  vsreport.use:
+    description: Allows players to submit reports.
+    default: true
+  vsreport.staff:
+    description: Allows staff to view and clear reports.
+    default: op
