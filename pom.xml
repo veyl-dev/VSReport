@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>studio.veyl</groupId>
     <artifactId>vsreport</artifactId>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <packaging>jar</packaging>
     <name>VSReport</name>
     <description>A lightweight player reporting system for Paper.</description>
@@ -24,7 +24,7 @@
         </dependency>
     </dependencies>
     <build>
-        <finalName>VSReport-1.0.1</finalName>
+        <finalName>VSReport-1.0.2</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
