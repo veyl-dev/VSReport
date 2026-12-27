@@ -1,5 +1,5 @@
 # MiniMessage formatting is supported. Use <#RRGGBB> for RGB colors.
-prefix: "<dark_gray>[<#55C7FF>VSReport</#55C7FF>]</dark_gray>"
+prefix: "<bold><dark_gray>[<#55C7FF>VSReport</#55C7FF>]</dark_gray></bold>"
 
 messages:
   player-only: "<red>This command can only be used in-game.</red>"
