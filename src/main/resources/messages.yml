@@ -1,5 +1,5 @@
 # MiniMessage formatting is supported. Use <#RRGGBB> for RGB colors.
-prefix: "<bold><dark_gray>[<#55C7FF>VSReport</#55C7FF>]</dark_gray></bold>"
+prefix: "<bold><#55C7FF>VSReport</#55C7FF></bold> <dark_gray>»</dark_gray>"
 
 messages:
   player-only: "<red>This command can only be used in-game.</red>"
@@ -23,7 +23,7 @@ messages:
   warning: "<#FF5555><bold>WARNING</bold></#FF5555> <dark_gray>»</dark_gray> <#FF5555>{player}</#FF5555> has received <#FFD45C>{count}</#FFD45C> reports."
   warning-detail: "<gray>Immediate action may be required.</gray>"
   no-reports: "<#71F521>There are no pending reports.</#71F521>"
-  reports-header: "<#55C7FF><bold>Pending Reports</bold></#55C7FF> <dark_gray>[<white>{count}</white>]</dark_gray>"
+  reports-header: "<#55C7FF><bold>Pending Reports</bold></#55C7FF> <dark_gray>•</dark_gray> <white>{count}</white>"
   report-entry: "<#55C7FF>#{id}</#55C7FF> <gray>Player: <#FF5555>{player}</#FF5555></gray>"
   report-entry-reason: "<gray>Reason: <white>{reason}</white></gray>"
   report-entry-reporter: "<gray>By: <#FFD45C>{reporter}</#FFD45C> <dark_gray>|</dark_gray> <gray>{time} ago</gray>"
