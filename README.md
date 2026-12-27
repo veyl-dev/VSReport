@@ -2,13 +2,15 @@
 
 A lightweight player reporting system for Paper servers, developed by **Veyl Studio**.
 
+**Current version: 1.0.1**
+
 ## Requirements
 - Paper 1.21.11
 - Java 21
 - No external plugin dependencies
 
 ## Installation
-1. Download `VSReport-1.0.0.jar` from the GitHub Actions build artifact or Releases.
+1. Download `VSReport-1.0.1.jar` from the GitHub Actions build artifact or Releases.
 2. Place it in your server's `plugins` folder.
 3. Restart the server.
 4. Customize `plugins/VSReport/config.yml` and `messages.yml` if needed.
@@ -34,13 +36,13 @@ Players with `vsreport.staff` cannot be reported through this command.
 - `settings.reports-per-page` — Reports per page (default: 5).
 - `settings.sounds` — Toggle notification sounds.
 
-All player-facing messages are configurable in `messages.yml`. MiniMessage and RGB colors are supported.
+All player-facing messages are configurable in `messages.yml`. MiniMessage and RGB colors are supported. The branded prefix is bold by default.
 
 ## Build
 ```bash
 mvn clean package
 ```
-Output: `target/VSReport-1.0.0.jar`.
+Output: `target/VSReport-1.0.1.jar`.
 
 ## Credits
 **Veyl Studio**
