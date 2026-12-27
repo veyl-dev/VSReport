@@ -1,0 +1,13 @@
+# VSReport settings
+settings:
+  # Seconds between reports submitted by the same player.
+  cooldown-seconds: 60
+
+  # Notify staff when a player reaches this many reports since their last clear.
+  max-reports-warning: 5
+
+  # Number of reports shown per /reports page.
+  reports-per-page: 5
+
+  # Play notification sounds for reporters and staff.
+  sounds: true
